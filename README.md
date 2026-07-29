@@ -1,10 +1,21 @@
+<table align="center">
+<tr>
+<td width="30%" align="center">
+<img src="https://github.com/patrick-p25s.png" width="180" style="border-radius:50%;border:3px solid #2563eb"/>
+</td>
+<td width="70%">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=140&section=header&text=Nomentsoa%20Patrick&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Madagascar&descAlignY=65&descSize=14" width="100%"/>
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=200&section=header&text=Nomentsoa%20Patrick&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Madagascar&descAlignY=55&descSize=18" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Full-stack+web+developer;FastAPI+%7C+React+%7C+Next.js+%7C+NestJS;Building+real+tools%2C+one+API+at+a+time;Etudiant+en+informatique+%C3%A0+l'EMIT&font=Fira+Code&center=true&width=500&height=45&color=2563EB&vCenter=true&size=20"/>
-
+<img src="https://readme-typing-svg.demolab.com/?lines=Etudiant+en+informatique+%40+EMIT;FastAPI+%7C+React+%7C+Next.js+%7C+NestJS;Je+construis+des+outils+concrets&font=Fira+Code&center=true&width=420&height=35&color=2563EB&vCenter=true&size=15"/>
 </div>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ### 👋 À propos
 
