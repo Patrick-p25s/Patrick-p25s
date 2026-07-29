@@ -6,38 +6,18 @@
 
 <br/><br/>
 
-## 🧩 Backend
+### 🧰 Stack & Outils
 
-<img src="https://skillicons.dev/icons?i=fastapi,nestjs,express,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,nestjs,nodejs,react,nextjs,tailwind,postgres,mysql,sqlite,prisma,docker,git,linux,python,js,ts&theme=dark" />
 
-## 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html&theme=dark" />
-
-## 🗄️ Bases de données
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma&theme=dark" />
-
-## 🛠️ Outils
-
-<img src="https://skillicons.dev/icons?i=docker,git,linux,bash&theme=dark" />
-
-<br/>
-
----
-
-## 💻 Top langages
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,mysql&theme=dark" />
-
-<br/>
+<br/><br/>
 
 ---
 
 ## 📬 Me contacter
 
 <a href="mailto:patricknomentsoa.p25s@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://wa.me/+261388545419"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+<a href="https://wa.me/261388545419"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://patrickportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://linkedin.com/in/patrick-nomentsoa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
